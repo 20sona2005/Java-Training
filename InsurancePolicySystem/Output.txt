@@ -1,0 +1,48 @@
+INSURANCE POLICY DETAILS
+------------------------
+Policy Number: 101
+Status: ACTIVE
+Premium: Rs. 25000.0
+
+Policy Number: 102
+Status: ACTIVE
+Premium: Rs. 5000.0
+
+Policy Number: 103
+Status: ACTIVE
+Premium: Rs. 2000.0
+
+Policy Number: 104
+Status: DRAFT
+Premium: Rs. 40000.0
+
+Policy Number: 105
+Status: ACTIVE
+Premium: Rs. 9000.0
+
+Policy Number: 106
+Status: LAPSED
+Premium: Rs. 2250.0
+
+Policy Number: 107
+Status: CANCELLED
+Premium: Rs. 30000.0
+
+Policy Number: 108
+Status: ACTIVE
+Premium: Rs. 14000.0
+
+REGIONAL PREMIUM COLLECTION
+Region 1 Total: Rs. 45000
+Region 2 Total: Rs. 52000
+Region 3 Total: Rs. 55000
+
+JAGGED ARRAY PREMIUM COLLECTION
+Region 1 Total: Rs. 25000
+Region 2 Total: Rs. 52000
+Region 3 Total: Rs. 85000
+
+HOME POLICY
+Policy Number: 109
+Status: ACTIVE
+Premium: Rs. 40000.0
