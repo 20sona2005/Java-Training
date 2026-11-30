@@ -1,0 +1,103 @@
+Sample Runs
+
+### Task 1 – Electricity Slab Calculation
+
+```text
+Enter units consumed: 250
+Total Electricity Bill: Rs. 750.0
+```
+
+### Task 2 – Consumer Category
+
+```text
+Enter consumer category (domestic/commercial/industrial): domestic
+Consumer Category: domestic
+Fixed Charge: Rs. 50.0
+```
+
+### Task 3 – Surcharge and Rebate
+
+```text
+Enter electricity bill amount: 1000
+Is payment late? (true/false): true
+Is payment made online? (true/false): true
+
+----- BILL DETAILS -----
+Original Bill: Rs. 1000.0
+Late Surcharge: Rs. 50.0
+Online Rebate: Rs. 20.0
+Final Bill: Rs. 1030.0
+```
+
+### Task 4 – 12-Month Statement and Meter Readings
+
+```text
+----- 12 MONTH ELECTRICITY STATEMENT -----
+Month  1 : Rs. 500.00
+Month  2 : Rs. 500.00
+Month  3 : Rs. 500.00
+...
+Month 12 : Rs. 500.00
+
+----- METER READING -----
+Enter meter reading (0 to stop): 150
+Meter reading recorded: 150
+Enter meter reading (0 to stop): 250
+Meter reading recorded: 250
+Enter meter reading (0 to stop): 0
+Meter reading process completed.
+```
+
+### Task 5 – Primitive Casting
+
+```text
+----- INTEGER DIVISION -----
+Integer Division: 2
+Correct Division: 2.5
+
+----- INTEGER OVERFLOW -----
+Maximum Integer Value: 2147483647
+After Overflow: -2147483648
+Correct Value using long: 2147483648
+
+----- DOUBLE TO INT CASTING -----
+Original Double Value: 199.99
+After Casting to int: 199
+Rounded Value: 200
+```
+
+---
+
+Boundary Test Values – Task 1
+
+**Using Progressive Slab Billing:**
+
+- First 100 units: ₹2 per unit
+- Next 100 units: ₹3 per unit
+- Next 200 units: ₹5 per unit
+- Above 400 units: ₹7 per unit
+
+### Expected Test Results
+
+| Test Case | Units Consumed | Expected Bill |
+|---|---:|---:|
+| TC01 | 100 | ₹200 |
+| TC02 | 101 | ₹203 |
+| TC03 | 200 | ₹500 |
+| TC04 | 201 | ₹505 |
+| TC05 | 400 | ₹1,400 |
+| TC06 | 401 | ₹1,507 |
+
+### Boundary Calculation Verification
+
+**For 401 units:**
+
+```text
+(100 × 2) + (100 × 3) + (200 × 5) + (1 × 7)
+
+= 200 + 300 + 1000 + 7
+
+= ₹1,507
+```
+
+**Result:** The expected electricity bill for 401 units is ₹1,507.
