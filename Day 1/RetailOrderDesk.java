@@ -7,6 +7,11 @@ class Order {
     String productName;
     int quantity;
     double price;
+    public int amount;
+    public Object pincode;
+    public int stock;
+    public boolean couponExpired;
+    public Object paymentMode;
 
     Order(int orderId, String customerName,
           String productName, int quantity, double price) {
@@ -16,6 +21,10 @@ class Order {
         this.productName = productName;
         this.quantity = quantity;
         this.price = price;
+    }
+
+    public Order(int i, int j, String string, int k, boolean b, String string2) {
+        //TODO Auto-generated constructor stub
     }
 
     public String toString() {

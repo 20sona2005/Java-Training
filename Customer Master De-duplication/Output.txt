@@ -1,0 +1,53 @@
+TASK 1 – CUSTOMER MASTER DE-DUPLICATION
+
+Total Customers: 3
+Unique Customers: 2
+103 Arun arun@gmail.com
+101 Sona sona@gmail.com
+
+
+TASK 2 – RECORD COMPARISON
+
+RECORD COMPARISON
+Equals: true
+HashCode: true
+ToString: CustomerRecord[id=101, name=Sona, email=sona@gmail.com]
+
+
+TASK 3 – STRING API AND STRING CONSTANT POOL
+
+Original Name:   Arun Kumar  
+After trim: Arun Kumar
+Uppercase: CHENNAI
+Lowercase: arun@gmail.com
+Length: 4
+First Character: J
+After Replace: Welcome Python
+Substring: Program
+Fruits:
+Apple
+Banana
+Mango
+Original String: Welcome Java
+Updated String: Welcome Python
+true
+false
+true
+
+
+TASK 4 – DEFAULT AND STATIC INTERFACE METHODS
+
+Email Notification: Your appointment is confirmed
+SMS Notification: Your appointment is at 10 AM
+Notification service is active
+Notification service is active
+ABC Hospital
+
+
+TASK 5 – MARKER INTERFACE AND FUNCTIONAL INTERFACE
+
+Account Number: 101
+Account Holder: Arun
+Balance: 50000.0
+Online Transactions Enabled
+Interest: 2500.0
