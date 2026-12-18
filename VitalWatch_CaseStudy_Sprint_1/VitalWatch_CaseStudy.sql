@@ -244,6 +244,9 @@ INSERT INTO CareTeamAssignment
 VALUES
 (9999, 101, '2026-11-22');
 
+ALTER TABLE Alert
+ADD COLUMN AcknowledgedAt DATETIME(6);
+
 SELECT COUNT(*) AS TotalPatients FROM Patient;
 SELECT COUNT(*) AS TotalWards FROM Ward;
 SELECT COUNT(*) AS TotalDevices FROM Device;

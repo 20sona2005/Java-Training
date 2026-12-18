@@ -1,1 +1,13 @@
 *.class
+
+
+# Ignore generated files
+target/
+.idea/
+
+# Ignore database credentials
+src/main/resources/settings.properties
+settings.properties
+
+# Ignore IDE files
+*.iml
